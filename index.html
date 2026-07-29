@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>❤️ For Tabassum ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    background:linear-gradient(135deg,#ff4e8b,#8b0000,#000);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial,sans-serif;
+}
+
+.container{
+    text-align:center;
+    position:relative;
+    z-index:10;
+}
+
+h1{
+    color:#fff;
+    font-size:60px;
+    text-shadow:0 0 20px #ff0080;
+    animation:glow 2s infinite alternate;
+}
+
+h2{
+    color:#fff;
+    margin-top:20px;
+    font-size:30px;
+}
+
+p{
+    color:#ffdede;
+    margin-top:15px;
+    font-size:22px;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px #ff0080;
+    }
+    to{
+        text-shadow:0 0 40px #ff0080,
+                     0 0 70px #ff66cc;
+    }
+}
+
+.heart{
+    position:absolute;
+    color:#ff2d75;
+    animation:float 8s linear infinite;
+    user-select:none;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh) scale(.5);
+        opacity:0;
+    }
+
+    10%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120vh) scale(1.8);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>I LOVE YOU ❤️</h1>
+
+<h2>Tabassum 💖</h2>
+
+<p>I Love You Jan Pakhhi ❤️</p>
+
+<p>Forever Yours,<br><b>Siam</b></p>
+
+</div>
+<script>
+
+function createHeart(){
+
+    const heart=document.createElement("div");
+
+    heart.className="heart";
+
+    heart.innerHTML="❤️";
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.fontSize=(20+Math.random()*40)+"px";
+
+    heart.style.animationDuration=(4+Math.random()*5)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },9000);
+
+}
+
+setInterval(createHeart,250);
+
+</script>
+
+</body>
+</html>
